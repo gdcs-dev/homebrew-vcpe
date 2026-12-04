@@ -1,9 +1,9 @@
 class Vcpe < Formula
   desc "Podman-based vCPE lab orchestration"
   homepage "https://github.com/gdcs-dev/vcpe"
-  url "https://github.com/gdcs-dev/vcpe/archive/refs/tags/v0.3.4.tar.gz"
-  version "0.3.4"
-  sha256 "20ba2cb2e73ea7102ea54363328de81052c409c3db0bb844c797879424485f6f"
+  url "https://github.com/gdcs-dev/vcpe/archive/refs/tags/v0.3.7.tar.gz"
+  version "0.3.7"
+  sha256 "4d6b7f8d79f324021221e419fedc6aa064810690813c4b2f69ebbc9cf993df93"
   license "MIT"
   head "https://github.com/gdcs-dev/vcpe.git", branch: "main"
 
